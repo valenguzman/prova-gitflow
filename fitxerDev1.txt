@@ -1,10 +1,13 @@
 Linia 1 de Fran
 Linia 2 de Fran
 Linia comuna 3
-Linia 4 de Fran
-Linia 5 de Fran
-Linia 6 de Fran
+Linia 4 de Valen
+Linia 5 de Valen
+Linia 6 de Valen
 Linia comuna 7
 Linia 8 de Fran
 Linia 9 de Fran
 Linia 10 de Fran
+Linia 8 de Valen
+Linia 9 de Valen
+Linia 10 de Valen
